@@ -517,8 +517,16 @@
         try { setCalendar(await api('/api/admin/calendar/regenerate', { method: 'POST' })); toast('Novo link gerado.'); } catch (e) { toast(e.message, true); }
       });
       $('#logout-btn').addEventListener('click', async () => { await api('/api/admin/logout', { method: 'POST' }).catch(() => {}); location.reload(); });
-      // Atualiza a agenda a cada minuto para ver novos clientes
-      setInterval(() => { if (!document.hidden && !$('#modal-root').children.length) refresh(); }, 60000);
+      // Atualiza a agenda a cada minuto para ver novos clientes.
+      // Nunca atualiza onde há campos para preencher (serviços, fechar agenda, calendário), nem enquanto
+      // a pessoa digita ou tem uma janela aberta: atualizar ali apagaria o que ainda não foi salvo.
+      setInterval(() => {
+        if (document.hidden || $('#modal-root').children.length) return;
+        if (state.tab !== 'agenda' && state.tab !== 'lista') return;
+        const a = document.activeElement;
+        if (a && /^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName) && a.closest('main')) return;
+        refresh();
+      }, 60000);
     }
     await loadServices().catch(() => {});
     refresh();

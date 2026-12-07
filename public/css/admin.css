@@ -6,6 +6,7 @@ body.admin { background: var(--bg-soft); font-size: 16px; }
 .login-card { width: 100%; max-width: 380px; background: #fff; border: 1px solid #000; padding: 36px 28px; }
 .login-card .brand { display: flex; justify-content: center; }
 .login-card .brand-name { font-size: 34px; }
+.login-card .login-back { margin-top: 10px; }
 .login-card p { text-align: center; color: var(--muted); margin: 4px 0 28px; font-family: var(--display); font-style: italic; font-size: 18px; }
 
 /* ---------- Topo e abas ---------- */

@@ -67,7 +67,7 @@ O site está preparado para a **Vercel** (o banco fica no Supabase). Em **Settin
 - `DATABASE_URL` (obrigatório), a connection string do Supabase;
 - `ADMIN_PASSWORD` (obrigatório), a senha do painel;
 - `SESSION_SECRET` (recomendado), um texto aleatório longo, para o login do painel não cair;
-- `PUBLIC_URL`, o endereço do site, por exemplo `https://dom-diego-barbearia.vercel.app`;
+- `PUBLIC_URL` é **opcional** na Vercel: sem ela, o site descobre o próprio endereço. Se for usar, desmarque **Sensitive** (a Vercel recusa variáveis `PUBLIC_*` marcadas como secretas);
 - opcionais: `SHOP_ADDRESS`, `SHOP_PHONE`, `SHOP_WHATSAPP`, SMTP e `OWNER_EMAIL`.
 
 Depois de mudar variáveis, faça um novo deploy (Deployments › ⋯ › Redeploy). Também funciona em qualquer hospedagem Node.js comum (Railway, Render, VPS) com as mesmas variáveis.

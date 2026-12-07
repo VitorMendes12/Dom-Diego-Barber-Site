@@ -23,7 +23,12 @@ app.use(express.static(path.join(__dirname, 'public'), { extensions: ['html'] })
 
 // Express 5 repassa erros de funções async para o tratador de erros no fim do arquivo.
 const baseUrl = (req) => (process.env.PUBLIC_URL || `${req.protocol}://${req.get('host')}`).replace(/\/$/, '');
-const notifyLater = (...args) => mailer.notify(...args).catch((e) => console.error(e));
+// Na Vercel o servidor pode ser desligado assim que responde: lá esperamos o e-mail terminar.
+// No computador/servidor comum, o e-mail sai em segundo plano e o cliente não espera.
+const notifyLater = (...args) => {
+  const p = mailer.notify(...args).catch((e) => console.error(e));
+  return process.env.VERCEL ? p : undefined;
+};
 
 function publicBooking(b) {
   return {
@@ -98,7 +103,7 @@ app.get('/api/availability', async (req, res) => {
 
 app.post('/api/bookings', async (req, res) => {
   const b = await bookingsLib.createBooking(req.body || {}, { mode: 'public' });
-  notifyLater(b, 'created');
+  await notifyLater(b, 'created');
   res.status(201).json({
     booking: publicBooking(b),
     links: { google: ics.googleCalendarLink(b), ics: `/api/bookings/${b.public_id}.ics` },
@@ -272,19 +277,19 @@ admin.get('/bookings', async (req, res) => {
 
 admin.post('/bookings', async (req, res) => {
   const b = await bookingsLib.createBooking(req.body || {}, { mode: 'admin' });
-  notifyLater(b, 'created', { customer: req.body?.notify !== false });
+  await notifyLater(b, 'created', { customer: req.body?.notify !== false });
   res.status(201).json(adminBooking(b));
 });
 
 admin.patch('/bookings/:id', async (req, res) => {
   const { after } = await bookingsLib.updateBooking(req.params.id, req.body || {});
-  notifyLater(after, 'updated', { customer: req.body?.notify !== false });
+  await notifyLater(after, 'updated', { customer: req.body?.notify !== false });
   res.json(adminBooking(after));
 });
 
 admin.post('/bookings/:id/cancel', async (req, res) => {
   const b = await bookingsLib.cancelBooking(req.params.id);
-  notifyLater(b, 'cancelled', { customer: req.body?.notify !== false });
+  await notifyLater(b, 'cancelled', { customer: req.body?.notify !== false });
   res.json(adminBooking(b));
 });
 
