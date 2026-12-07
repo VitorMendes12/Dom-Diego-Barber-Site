@@ -244,6 +244,37 @@
     loadDays();
   }
 
+  // ---------- Rodapé: endereço com mapa e WhatsApp ----------
+  const onlyDigits = (s) => String(s || '').replace(/\D/g, '');
+  function formatBR(s) {
+    let d = onlyDigits(s);
+    if (d.length >= 12 && d.startsWith('55')) d = d.slice(2);
+    if (d.length === 11) return `(${d.slice(0, 2)}) ${d.slice(2, 7)}-${d.slice(7)}`;
+    if (d.length === 10) return `(${d.slice(0, 2)}) ${d.slice(2, 6)}-${d.slice(6)}`;
+    return String(s);
+  }
+
+  function renderFooter({ shopAddress, shopPhone, shopWhatsapp }) {
+    if (shopAddress) {
+      const q = encodeURIComponent(shopAddress);
+      $('#shop-address').textContent = shopAddress;
+      $('#shop-route').href = `https://www.google.com/maps/dir/?api=1&destination=${q}`;
+      $('#shop-map').src = `https://www.google.com/maps?q=${q}&output=embed&hl=pt-BR`;
+      $('#card-address').hidden = false;
+      $('#card-map').hidden = false;
+    }
+    // O contato é só o WhatsApp: usa o número do WhatsApp ou, se não houver, o telefone
+    const number = shopWhatsapp || shopPhone;
+    const digits = onlyDigits(number);
+    if (digits) {
+      const link = $('#shop-phone');
+      link.href = `https://wa.me/${digits.length <= 11 ? '55' + digits : digits}`;
+      link.setAttribute('aria-label', `Conversar no WhatsApp: ${formatBR(number)}`);
+      $('#shop-phone-text').textContent = formatBR(number);
+      $('#card-phone').hidden = false;
+    }
+  }
+
   async function init() {
     $('#year').textContent = new Date().getFullYear();
     $('#f-phone').addEventListener('input', (e) => { e.target.value = maskPhone(e.target.value); });
@@ -255,13 +286,7 @@
     loadNext();
     try {
       state.config = await api('/api/config');
-      if (state.config.shopAddress) { $('#shop-address').textContent = state.config.shopAddress; $('#card-address').hidden = false; }
-      if (state.config.shopPhone) {
-        const p = $('#shop-phone');
-        if (state.config.shopWhatsapp) p.append(el('a', { href: `https://wa.me/${state.config.shopWhatsapp}`, target: '_blank', rel: 'noopener' }, state.config.shopPhone));
-        else p.textContent = state.config.shopPhone;
-        $('#card-phone').hidden = false;
-      }
+      renderFooter(state.config);
       renderServices();
       updateResumo();
       await loadDays();

@@ -272,14 +272,31 @@ textarea.input { padding: 12px 14px; }
 .confirmado small { display: block; color: var(--faint); margin-top: 16px; }
 
 /* ---------- A porta (contato) ---------- */
-.porta-final { background: #000; color: #fff; padding: 96px 0 40px; }
-.porta-final h2 { font-family: var(--display); font-weight: 700; font-size: clamp(40px, 6vw, 72px); line-height: 1; margin: 0 0 48px; }
-.porta-final .cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 32px 48px; border-top: 1.5px solid rgba(255,255,255,.75); padding-top: 28px; }
-.porta-final .logo { width: min(420px, 100%); height: auto; filter: invert(1); }
-.porta-final h3 { font-family: var(--display); font-style: italic; font-weight: 500; font-size: 22px; margin: 0 0 8px; }
-.porta-final p { margin: 0; color: #d6d6d3; }
-.porta-final .rodape { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; margin-top: 96px; font-size: 14px; color: #a8a8a5; }
+.porta-final { background: #000; color: #fff; padding: 88px 0 40px; }
+.porta-final h2 { font-family: var(--display); font-weight: 700; font-size: clamp(36px, 5vw, 56px); line-height: 1; margin: 0 0 40px; }
+.porta-final .logo { display: block; width: min(380px, 100%); height: auto; filter: invert(1); }
 .porta-final a { color: #fff; }
+
+.rodape-grade { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 48px 64px; align-items: stretch; }
+.rodape-grade:not(:has(.rodape-mapa:not([hidden]))) { grid-template-columns: minmax(0, 1fr); }
+@media (max-width: 900px) { .rodape-grade { grid-template-columns: minmax(0, 1fr); } }
+
+.dado { border-top: 1px solid rgba(255,255,255,.28); padding: 22px 0; }
+.porta-final h3 { font-family: var(--display); font-style: italic; font-weight: 500; font-size: 20px; margin: 0 0 8px; }
+.porta-final p { margin: 0; color: #d6d6d3; font-size: 18px; }
+.rota { display: inline-block; margin-top: 10px; font-size: 15px; }
+
+/* WhatsApp: ícone ao lado do número, tudo clicável (alvo de toque de 48px) */
+.zap { display: inline-flex; align-items: center; gap: 12px; min-height: 48px; font-size: 22px; font-weight: 600; text-decoration: none; }
+.zap svg { width: 28px; height: 28px; flex: none; }
+@media (hover: hover) and (pointer: fine) { .zap:hover span { text-decoration: underline; text-underline-offset: .2em; } }
+
+/* Mapa do Google em preto e branco, para combinar com o resto */
+.rodape-mapa { position: relative; min-height: 380px; border: 1px solid rgba(255,255,255,.28); overflow: hidden; background: #111; }
+.rodape-mapa iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; filter: grayscale(1) invert(.92) contrast(.9); }
+@media (max-width: 900px) { .rodape-mapa { min-height: 300px; } }
+
+.porta-final .rodape { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; margin-top: 72px; padding-top: 24px; border-top: 1px solid rgba(255,255,255,.28); font-size: 14px; color: #a8a8a5; }
 
 .spinner { width: 18px; height: 18px; border-radius: 50%; border: 2px solid currentColor; border-right-color: transparent; animation: spin 600ms linear infinite; display: inline-block; }
 @keyframes spin { to { transform: rotate(360deg); } }
