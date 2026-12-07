@@ -4,18 +4,26 @@ Site para o cliente agendar horário e painel para o barbeiro gerenciar a agenda
 
 ## Como rodar
 
-Requer **Node.js 22.13 ou mais novo** (usa o SQLite embutido no Node, sem banco externo).
+Requer **Node.js 22 ou mais novo** e um banco **PostgreSQL** (usamos o Supabase, plano grátis).
 
 ```bash
 npm install
-cp .env.example .env   # e preencha (a senha do painel fica em ADMIN_PASSWORD)
+cp .env.example .env   # preencha DATABASE_URL e ADMIN_PASSWORD
 npm start
 ```
 
 - Site: http://localhost:3000
 - Painel: http://localhost:3000/admin
 
-Os dados ficam em `data/barbearia.db`. **Faça backup dessa pasta.**
+### Banco de dados (Supabase)
+
+1. Crie um projeto em https://supabase.com.
+2. Em **Project Settings › Database › Connection string**, copie a versão **Transaction pooler** (porta 6543) e troque `[YOUR-PASSWORD]` pela senha do banco.
+3. Coloque em `DATABASE_URL` no `.env` e nas variáveis da Vercel.
+
+As tabelas e os serviços iniciais são criados sozinhos na primeira conexão (a estrutura está em [lib/schema.js](lib/schema.js)). Todas as tabelas ficam com RLS ligado e sem regras, então a API pública do Supabase não enxerga os dados dos clientes; só o servidor do site acessa.
+
+O Supabase faz backup diário no plano grátis. No plano grátis, um projeto sem nenhum acesso por 7 dias é pausado; reative no painel do Supabase.
 
 ## Regras da agenda
 
@@ -54,7 +62,12 @@ O cliente só vê horários livres. Um índice no banco impede dois agendamentos
 
 ## Publicar na internet
 
-Qualquer hospedagem que rode Node.js com disco persistente serve (VPS, Railway, Render com disco, Fly.io com volume). Precisa de:
-- HTTPS (obrigatório para o link de assinatura da agenda funcionar no celular);
-- `PUBLIC_URL` no `.env` com o endereço final do site;
-- a pasta `data/` em disco persistente (ou defina `DATA_DIR`).
+O site está preparado para a **Vercel** (o banco fica no Supabase). Em **Settings › Environment Variables** da Vercel, cadastre:
+
+- `DATABASE_URL` (obrigatório), a connection string do Supabase;
+- `ADMIN_PASSWORD` (obrigatório), a senha do painel;
+- `SESSION_SECRET` (recomendado), um texto aleatório longo, para o login do painel não cair;
+- `PUBLIC_URL`, o endereço do site, por exemplo `https://dom-diego-barbearia.vercel.app`;
+- opcionais: `SHOP_ADDRESS`, `SHOP_PHONE`, `SHOP_WHATSAPP`, SMTP e `OWNER_EMAIL`.
+
+Depois de mudar variáveis, faça um novo deploy (Deployments › ⋯ › Redeploy). Também funciona em qualquer hospedagem Node.js comum (Railway, Render, VPS) com as mesmas variáveis.

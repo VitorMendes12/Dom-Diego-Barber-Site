@@ -1,0 +1,594 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-25T04:32:21.780Z",
+  "title": "Design System: Barbearia Dom Diego",
+  "extensions": {
+    "colorMeta": {
+      "enamel-black": {
+        "role": "primary",
+        "displayName": "Esmalte Preto",
+        "canonical": "#000000",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(26% 0 0)",
+          "oklch(37% 0 0)",
+          "oklch(48% 0 0)",
+          "oklch(60% 0 0)",
+          "oklch(72% 0 0)",
+          "oklch(84% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "wall-white": {
+        "role": "primary",
+        "displayName": "Branco de Parede",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "oklch(15% 0 89.9)",
+          "oklch(26% 0 89.9)",
+          "oklch(37% 0 89.9)",
+          "oklch(48% 0 89.9)",
+          "oklch(60% 0 89.9)",
+          "oklch(72% 0 89.9)",
+          "oklch(84% 0 89.9)",
+          "oklch(95% 0 89.9)"
+        ]
+      },
+      "dark-glass": {
+        "role": "neutral",
+        "displayName": "Vidro Escuro",
+        "canonical": "#0c0c0c",
+        "tonalRamp": [
+          "oklch(15% 0 89.9)",
+          "oklch(26% 0 89.9)",
+          "oklch(37% 0 89.9)",
+          "oklch(48% 0 89.9)",
+          "oklch(60% 0 89.9)",
+          "oklch(72% 0 89.9)",
+          "oklch(84% 0 89.9)",
+          "oklch(95% 0 89.9)"
+        ]
+      },
+      "soft-wall": {
+        "role": "neutral",
+        "displayName": "Parede Suave",
+        "canonical": "#f6f6f4",
+        "tonalRamp": [
+          "oklch(15% 0.0007 106.4)",
+          "oklch(26% 0.0015 106.4)",
+          "oklch(37% 0.0025 106.4)",
+          "oklch(48% 0.0026 106.4)",
+          "oklch(60% 0.0026 106.4)",
+          "oklch(72% 0.0026 106.4)",
+          "oklch(84% 0.0015 106.4)",
+          "oklch(95% 0.0007 106.4)"
+        ]
+      },
+      "sill-grey": {
+        "role": "neutral",
+        "displayName": "Cinza Peitoril",
+        "canonical": "#efefed",
+        "tonalRamp": [
+          "oklch(15% 0.0007 106.4)",
+          "oklch(26% 0.0015 106.4)",
+          "oklch(37% 0.0025 106.4)",
+          "oklch(48% 0.0027 106.4)",
+          "oklch(60% 0.0027 106.4)",
+          "oklch(72% 0.0026 106.4)",
+          "oklch(84% 0.0015 106.4)",
+          "oklch(95% 0.0007 106.4)"
+        ]
+      },
+      "hairline": {
+        "role": "neutral",
+        "displayName": "Filete Fino",
+        "canonical": "#dcdcd9",
+        "tonalRamp": [
+          "oklch(15% 0.001 106.5)",
+          "oklch(26% 0.0023 106.5)",
+          "oklch(37% 0.0038 106.5)",
+          "oklch(48% 0.0041 106.5)",
+          "oklch(60% 0.0041 106.5)",
+          "oklch(72% 0.004 106.5)",
+          "oklch(84% 0.0023 106.5)",
+          "oklch(95% 0.001 106.5)"
+        ]
+      },
+      "option-rule": {
+        "role": "neutral",
+        "displayName": "Filete de Opção",
+        "canonical": "#c9c9c6",
+        "tonalRamp": [
+          "oklch(15% 0.001 106.5)",
+          "oklch(26% 0.0023 106.5)",
+          "oklch(37% 0.0039 106.5)",
+          "oklch(48% 0.0041 106.5)",
+          "oklch(60% 0.0041 106.5)",
+          "oklch(72% 0.004 106.5)",
+          "oklch(84% 0.0023 106.5)",
+          "oklch(95% 0.001 106.5)"
+        ]
+      },
+      "input-rule": {
+        "role": "neutral",
+        "displayName": "Filete de Campo",
+        "canonical": "#8f8f8c",
+        "tonalRamp": [
+          "oklch(15% 0.0011 106.5)",
+          "oklch(26% 0.0025 106.5)",
+          "oklch(37% 0.0041 106.5)",
+          "oklch(48% 0.0044 106.5)",
+          "oklch(60% 0.0044 106.5)",
+          "oklch(72% 0.0043 106.5)",
+          "oklch(84% 0.0025 106.5)",
+          "oklch(95% 0.0011 106.5)"
+        ]
+      },
+      "muted-ink": {
+        "role": "neutral",
+        "displayName": "Tinta Apagada",
+        "canonical": "#4d4d4b",
+        "tonalRamp": [
+          "oklch(15% 0.0008 106.5)",
+          "oklch(26% 0.0018 106.5)",
+          "oklch(37% 0.0031 106.5)",
+          "oklch(48% 0.0033 106.5)",
+          "oklch(60% 0.0033 106.5)",
+          "oklch(72% 0.0032 106.5)",
+          "oklch(84% 0.0018 106.5)",
+          "oklch(95% 0.0008 106.5)"
+        ]
+      },
+      "faint-ink": {
+        "role": "neutral",
+        "displayName": "Tinta Fraca",
+        "canonical": "#6b6b68",
+        "tonalRamp": [
+          "oklch(15% 0.0012 106.6)",
+          "oklch(26% 0.0026 106.6)",
+          "oklch(37% 0.0044 106.6)",
+          "oklch(48% 0.0046 106.6)",
+          "oklch(60% 0.0046 106.6)",
+          "oklch(72% 0.0045 106.6)",
+          "oklch(84% 0.0026 106.6)",
+          "oklch(95% 0.0012 106.6)"
+        ]
+      },
+      "disabled-ink": {
+        "role": "neutral",
+        "displayName": "Tinta Desabilitada",
+        "canonical": "#8a8a87",
+        "tonalRamp": [
+          "oklch(15% 0.0011 106.5)",
+          "oklch(26% 0.0025 106.5)",
+          "oklch(37% 0.0042 106.5)",
+          "oklch(48% 0.0044 106.5)",
+          "oklch(60% 0.0044 106.5)",
+          "oklch(72% 0.0043 106.5)",
+          "oklch(84% 0.0025 106.5)",
+          "oklch(95% 0.0011 106.5)"
+        ]
+      },
+      "glass-rule": {
+        "role": "neutral",
+        "displayName": "Filete do Vidro",
+        "canonical": "rgba(255, 255, 255, 0.75)",
+        "tonalRamp": [
+          "rgba(255, 255, 255, 0.1)",
+          "rgba(255, 255, 255, 0.2)",
+          "rgba(255, 255, 255, 0.3)",
+          "rgba(255, 255, 255, 0.4)",
+          "rgba(255, 255, 255, 0.55)",
+          "rgba(255, 255, 255, 0.7)",
+          "rgba(255, 255, 255, 0.85)",
+          "rgba(255, 255, 255, 0.95)"
+        ]
+      },
+      "glass-ink-muted": {
+        "role": "neutral",
+        "displayName": "Tinta Apagada do Vidro",
+        "canonical": "rgba(255, 255, 255, 0.78)",
+        "tonalRamp": [
+          "rgba(255, 255, 255, 0.1)",
+          "rgba(255, 255, 255, 0.2)",
+          "rgba(255, 255, 255, 0.3)",
+          "rgba(255, 255, 255, 0.4)",
+          "rgba(255, 255, 255, 0.55)",
+          "rgba(255, 255, 255, 0.7)",
+          "rgba(255, 255, 255, 0.85)",
+          "rgba(255, 255, 255, 0.95)"
+        ]
+      },
+      "night-rule": {
+        "role": "neutral",
+        "displayName": "Filete Noturno",
+        "canonical": "#5a5a58",
+        "tonalRamp": [
+          "oklch(15% 0.0008 106.5)",
+          "oklch(26% 0.0018 106.5)",
+          "oklch(37% 0.003 106.5)",
+          "oklch(48% 0.0032 106.5)",
+          "oklch(60% 0.0032 106.5)",
+          "oklch(72% 0.0031 106.5)",
+          "oklch(84% 0.0018 106.5)",
+          "oklch(95% 0.0008 106.5)"
+        ]
+      },
+      "night-ink-muted": {
+        "role": "neutral",
+        "displayName": "Tinta Noturna",
+        "canonical": "#d6d6d3",
+        "tonalRamp": [
+          "oklch(15% 0.001 106.5)",
+          "oklch(26% 0.0023 106.5)",
+          "oklch(37% 0.0038 106.5)",
+          "oklch(48% 0.0041 106.5)",
+          "oklch(60% 0.0041 106.5)",
+          "oklch(72% 0.004 106.5)",
+          "oklch(84% 0.0023 106.5)",
+          "oklch(95% 0.001 106.5)"
+        ]
+      },
+      "danger-red": {
+        "role": "tertiary",
+        "displayName": "Vermelho de Aviso",
+        "canonical": "#a3160f",
+        "tonalRamp": [
+          "oklch(15% 0.0437 29.1)",
+          "oklch(26% 0.098 29.1)",
+          "oklch(37% 0.1654 29.1)",
+          "oklch(48% 0.175 29.1)",
+          "oklch(60% 0.175 29.1)",
+          "oklch(72% 0.1715 29.1)",
+          "oklch(84% 0.098 29.1)",
+          "oklch(95% 0.0437 29.1)"
+        ]
+      },
+      "danger-wash": {
+        "role": "tertiary",
+        "displayName": "Lavagem de Aviso",
+        "canonical": "#fbeceb",
+        "tonalRamp": [
+          "oklch(15% 0.0041 22.1)",
+          "oklch(26% 0.0092 22.1)",
+          "oklch(37% 0.0155 22.1)",
+          "oklch(48% 0.0164 22.1)",
+          "oklch(60% 0.0164 22.1)",
+          "oklch(72% 0.016 22.1)",
+          "oklch(84% 0.0092 22.1)",
+          "oklch(95% 0.0041 22.1)"
+        ]
+      },
+      "danger-night": {
+        "role": "tertiary",
+        "displayName": "Vermelho Noturno",
+        "canonical": "#ffb4ad",
+        "tonalRamp": [
+          "oklch(15% 0.0222 25.1)",
+          "oklch(26% 0.0497 25.1)",
+          "oklch(37% 0.0838 25.1)",
+          "oklch(48% 0.0887 25.1)",
+          "oklch(60% 0.0887 25.1)",
+          "oklch(72% 0.0869 25.1)",
+          "oklch(84% 0.0497 25.1)",
+          "oklch(95% 0.0222 25.1)"
+        ]
+      },
+      "ok-green": {
+        "role": "tertiary",
+        "displayName": "Verde de Confirmação",
+        "canonical": "#1d5c32",
+        "tonalRamp": [
+          "oklch(15% 0.0235 151.1)",
+          "oklch(26% 0.0527 151.1)",
+          "oklch(37% 0.089 151.1)",
+          "oklch(48% 0.0942 151.1)",
+          "oklch(60% 0.0942 151.1)",
+          "oklch(72% 0.0923 151.1)",
+          "oklch(84% 0.0527 151.1)",
+          "oklch(95% 0.0235 151.1)"
+        ]
+      },
+      "ok-wash": {
+        "role": "tertiary",
+        "displayName": "Lavagem de Confirmação",
+        "canonical": "#edf5ef",
+        "tonalRamp": [
+          "oklch(15% 0.0029 153.7)",
+          "oklch(26% 0.0065 153.7)",
+          "oklch(37% 0.011 153.7)",
+          "oklch(48% 0.0116 153.7)",
+          "oklch(60% 0.0116 153.7)",
+          "oklch(72% 0.0114 153.7)",
+          "oklch(84% 0.0065 153.7)",
+          "oklch(95% 0.0029 153.7)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Letreiro",
+        "purpose": "Só o nome \"Dom Diego\" pintado no vidro da vitrine, letra branca com filete preto por fora."
+      },
+      "display-italic": {
+        "displayName": "Letreiro Itálico",
+        "purpose": "\"Barbearia\" acima do nome, no letreiro."
+      },
+      "headline": {
+        "displayName": "Título de Seção",
+        "purpose": "Títulos de seção, confirmação \"Está marcado.\" e nome no rodapé."
+      },
+      "vacancy": {
+        "displayName": "Vaga Livre",
+        "purpose": "A próxima vaga livre na porta, sublinhada com 2px e clicável."
+      },
+      "headline-italic": {
+        "displayName": "Itálico da Porta",
+        "purpose": "\"Só com hora marcada\"; a mesma voz em 22px no rodapé, 20px no rótulo do dia do painel, 18px no login."
+      },
+      "panel-title": {
+        "displayName": "Título do Painel",
+        "purpose": "Títulos das abas do painel do barbeiro."
+      },
+      "title": {
+        "displayName": "Linha da Tabela",
+        "purpose": "Nome e preço na tabela de serviços pintada."
+      },
+      "step-number": {
+        "displayName": "Número na Margem",
+        "purpose": "Números 1 a 4 do agendamento (30px no celular)."
+      },
+      "body": {
+        "displayName": "Texto",
+        "purpose": "Texto corrido do site, números tabulares; introduções até 52ch."
+      },
+      "body-admin": {
+        "displayName": "Texto do Painel",
+        "purpose": "Texto corrido do painel."
+      },
+      "label": {
+        "displayName": "Rótulo",
+        "purpose": "Rótulos de campo."
+      },
+      "button": {
+        "displayName": "Placa",
+        "purpose": "Texto das placas (botões); 14px nas pequenas."
+      },
+      "small": {
+        "displayName": "Miúdo",
+        "purpose": "Dicas, sublinhas e rodapé."
+      }
+    },
+    "shadows": [
+      {
+        "name": "modal-lift",
+        "value": "0 24px 48px -16px rgba(0, 0, 0, .35)",
+        "purpose": "Só a janela (modal) do painel."
+      },
+      {
+        "name": "toast-lift",
+        "value": "0 12px 32px -10px rgba(0, 0, 0, .4)",
+        "purpose": "Só o aviso fixo do painel."
+      },
+      {
+        "name": "sign-outline",
+        "value": "drop-shadow(1px 0 0 #000) drop-shadow(-1px 0 0 #000) drop-shadow(0 1px 0 #000) drop-shadow(0 -1px 0 #000)",
+        "purpose": "Filter, não box-shadow: o filete preto por fora da letra branca do letreiro."
+      },
+      {
+        "name": "glass-reflection",
+        "value": "linear-gradient(112deg, transparent 0 22%, rgba(255,255,255,.075) 29%, transparent 36%), linear-gradient(180deg, rgba(0,0,0,.35), rgba(0,0,0,0) 28%, rgba(0,0,0,.2) 48%, rgba(0,0,0,.72) 100%)",
+        "purpose": "Reflexo diagonal e véu do vidro, sobre a foto da vitrine."
+      },
+      {
+        "name": "glass-photo",
+        "value": "filter: grayscale(1) contrast(1.08) brightness(.62); mask-image: linear-gradient(90deg, transparent, #000 38%)",
+        "purpose": "Tratamento da foto atrás do vidro (no celular: contraste 1.05, brilho .42, máscara vertical 180deg #000 45% → transparente)."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.23, 1, 0.32, 1)",
+        "purpose": "Retorno de toque (escala) e entrada da janela."
+      },
+      {
+        "name": "ease-in-out",
+        "value": "cubic-bezier(0.77, 0, 0.175, 1)",
+        "purpose": "A pincelada do letreiro."
+      },
+      {
+        "name": "sign-paint",
+        "value": "1200ms cubic-bezier(0.77, 0, 0.175, 1) 200ms both; segunda linha com atraso de 420ms",
+        "purpose": "O letreiro é pintado uma vez, da esquerda para a direita: contorno branco visível desde o primeiro quadro, branco preenche, contorno some. Com movimento reduzido, aparece pronto."
+      },
+      {
+        "name": "press",
+        "value": "transform 160ms cubic-bezier(0.23, 1, 0.32, 1); scale(0.97)",
+        "purpose": "Placas e opções ao pressionar; desligado com movimento reduzido."
+      },
+      {
+        "name": "paint-swap",
+        "value": "150ms ease (placas, campos, abas, segmentos); 120ms ease (opções de serviço, dia e horário)",
+        "purpose": "Inversão de tinta no hover e na escolha."
+      },
+      {
+        "name": "modal-enter",
+        "value": "transform 250ms + opacity 250ms cubic-bezier(0.23, 1, 0.32, 1), de scale(.96); fundo 200ms ease",
+        "purpose": "Entrada da janela via @starting-style; com movimento reduzido, só opacidade 200ms."
+      },
+      {
+        "name": "toast-enter",
+        "value": "transform 400ms ease, opacity 400ms ease, de translateY(100%)",
+        "purpose": "Aviso sobe do rodapé; com movimento reduzido, só opacidade 200ms."
+      },
+      {
+        "name": "spinner",
+        "value": "600ms linear infinite",
+        "purpose": "Carregando horários e listas."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "phone",
+        "value": "640px"
+      },
+      {
+        "name": "gutter-tablet",
+        "value": "768px"
+      },
+      {
+        "name": "admin-stack",
+        "value": "860px"
+      },
+      {
+        "name": "stack",
+        "value": "900px"
+      },
+      {
+        "name": "gutter-desktop",
+        "value": "1200px"
+      },
+      {
+        "name": "container-max",
+        "value": "1280px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Placa (botão principal)",
+      "kind": "button",
+      "refersTo": "button-plate",
+      "description": "Placa preta retangular de cantos 2px; o hover inverte as tintas, pressionar escala 0,97.",
+      "html": "<button class=\"ds-btn\">Marcar esse horário</button>",
+      "css": ".ds-btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 52px; padding: 0 28px; border-radius: 2px; border: 1.5px solid #000; background: #000; color: #fff; font-family: 'Hanken Grotesk', system-ui, sans-serif; font-weight: 600; font-size: 16px; letter-spacing: .01em; white-space: nowrap; cursor: pointer; transition: transform 160ms cubic-bezier(0.23, 1, 0.32, 1), background-color 150ms ease, color 150ms ease; } .ds-btn:hover { background: #fff; color: #000; } .ds-btn:active { transform: scale(0.97); } .ds-btn:focus-visible { outline: 2px solid #000; outline-offset: 3px; }"
+    },
+    {
+      "name": "Placa fantasma",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "Placa transparente com filete preto; no hover vira placa preta.",
+      "html": "<button class=\"ds-btn-ghost\">Salvar na agenda do iPhone</button>",
+      "css": ".ds-btn-ghost { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 28px; border-radius: 2px; border: 1.5px solid #000; background: transparent; color: #000; font-family: 'Hanken Grotesk', system-ui, sans-serif; font-weight: 600; font-size: 16px; letter-spacing: .01em; cursor: pointer; transition: transform 160ms cubic-bezier(0.23, 1, 0.32, 1), background-color 150ms ease, color 150ms ease; } .ds-btn-ghost:hover { background: #000; color: #fff; } .ds-btn-ghost:active { transform: scale(0.97); } .ds-btn-ghost:focus-visible { outline: 2px solid #000; outline-offset: 3px; }"
+    },
+    {
+      "name": "Tabela de preços pintada",
+      "kind": "custom",
+      "refersTo": "price-row",
+      "description": "Linhas de serviço com nome e preço em Bodoni ligados por pontilhado; aberta por filete preto.",
+      "html": "<ul class=\"ds-precos\"><li><div class=\"ds-topo\"><span class=\"ds-nome\">Corte</span><span class=\"ds-pontos\"></span><span class=\"ds-valor\">R$ 50,00</span></div><p class=\"ds-desc\">Tesoura e máquina, com acabamento.</p></li><li><div class=\"ds-topo\"><span class=\"ds-nome\">Barba</span><span class=\"ds-pontos\"></span><span class=\"ds-valor\">R$ 35,00</span></div></li></ul>",
+      "css": ".ds-precos { list-style: none; margin: 0; padding: 0; color: #000; font-family: 'Hanken Grotesk', system-ui, sans-serif; } .ds-precos li { padding: 18px 0; border-bottom: 1px solid #dcdcd9; } .ds-precos li:first-child { border-top: 1.5px solid #000; } .ds-topo { display: flex; align-items: baseline; gap: 12px; } .ds-nome, .ds-valor { font-family: 'Bodoni Moda', 'Bodoni 72', Didot, serif; font-weight: 600; font-size: 26px; line-height: 1.2; white-space: nowrap; } .ds-pontos { flex: 1; min-width: 24px; border-bottom: 2px dotted #000; transform: translateY(-0.3em); } .ds-desc { margin: 4px 0 0; color: #4d4d4b; font-size: 15px; }"
+    },
+    {
+      "name": "Opção de serviço",
+      "kind": "chip",
+      "refersTo": "service-choice",
+      "description": "Linha da tabela que vira faixa preta quando escolhida.",
+      "html": "<div class=\"ds-choices\"><button class=\"ds-choice\" aria-pressed=\"true\"><span class=\"ds-t\">Corte</span><span class=\"ds-s\">R$ 50,00</span></button><button class=\"ds-choice\" aria-pressed=\"false\"><span class=\"ds-t\">Barba</span><span class=\"ds-s\">R$ 35,00</span></button></div>",
+      "css": ".ds-choices { display: flex; flex-direction: column; max-width: 640px; border-top: 1.5px solid #000; } .ds-choice { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; min-height: 56px; padding: 14px 12px; text-align: left; background: transparent; color: #000; border: 0; border-bottom: 1px solid #dcdcd9; border-radius: 0; cursor: pointer; font-family: 'Hanken Grotesk', system-ui, sans-serif; transition: transform 160ms cubic-bezier(0.23, 1, 0.32, 1), background-color 120ms ease, color 120ms ease; } .ds-choice .ds-t { font-weight: 600; font-size: 17px; } .ds-choice .ds-s { font-family: 'Bodoni Moda', 'Bodoni 72', Didot, serif; font-weight: 600; font-size: 20px; } .ds-choice:hover:not([aria-pressed=\"true\"]) { background: #efefed; } .ds-choice[aria-pressed=\"true\"] { background: #000; color: #fff; } .ds-choice:active { transform: scale(0.97); } .ds-choice:focus-visible { outline: 2px solid #000; outline-offset: 3px; }"
+    },
+    {
+      "name": "Dias e horários",
+      "kind": "chip",
+      "refersTo": "slot-choice",
+      "description": "Opções com filete de 1px e cantos 2px; escolhida em esmalte preto; reservada em cinza peitoril.",
+      "html": "<div class=\"ds-days\"><button class=\"ds-day\" aria-pressed=\"true\"><div class=\"ds-wd\">qua</div><div class=\"ds-dn\">26</div><div class=\"ds-mo\">nov</div><div class=\"ds-tag\">9 vagas</div></button><button class=\"ds-day\" disabled><div class=\"ds-wd\">seg</div><div class=\"ds-dn\">1</div><div class=\"ds-mo\">dez</div><div class=\"ds-tag\">fechado</div></button></div><div class=\"ds-slots\"><button class=\"ds-slot\">08:00</button><button class=\"ds-slot\" aria-pressed=\"true\">08:40</button><button class=\"ds-slot\" disabled>09:20<small>reservado</small></button></div>",
+      "css": ".ds-days { display: flex; gap: 6px; margin-bottom: 16px; } .ds-slots { display: grid; grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); gap: 6px; } .ds-day, .ds-slot { background: transparent; color: #000; border: 1px solid #c9c9c6; border-radius: 2px; cursor: pointer; font-family: 'Hanken Grotesk', system-ui, sans-serif; transition: transform 160ms cubic-bezier(0.23, 1, 0.32, 1), background-color 120ms ease, color 120ms ease, border-color 120ms ease; } .ds-day { flex: 0 0 76px; padding: 10px 4px 8px; text-align: center; } .ds-wd, .ds-mo { font-size: 13px; } .ds-dn { font-family: 'Bodoni Moda', 'Bodoni 72', Didot, serif; font-weight: 700; font-size: 30px; line-height: 1.1; } .ds-tag { font-size: 12px; margin-top: 2px; color: #6b6b68; } .ds-slot { min-height: 52px; font-weight: 600; font-size: 17px; display: flex; flex-direction: column; align-items: center; justify-content: center; line-height: 1.15; } .ds-day:hover:not(:disabled):not([aria-pressed=\"true\"]), .ds-slot:hover:not(:disabled):not([aria-pressed=\"true\"]) { border-color: #000; } .ds-day[aria-pressed=\"true\"], .ds-slot[aria-pressed=\"true\"] { background: #000; border-color: #000; color: #fff; } .ds-day[aria-pressed=\"true\"] .ds-tag { color: #cfcfcc; } .ds-day:disabled { border-color: transparent; color: #8a8a87; cursor: not-allowed; } .ds-day:disabled .ds-tag { color: #8a8a87; } .ds-slot:disabled { border-color: transparent; background: #efefed; color: #8a8a87; font-weight: 400; cursor: not-allowed; } .ds-slot:disabled small { font-size: 11px; } .ds-day:active:not(:disabled), .ds-slot:active:not(:disabled) { transform: scale(0.97); } .ds-day:focus-visible, .ds-slot:focus-visible { outline: 2px solid #000; outline-offset: 3px; }"
+    },
+    {
+      "name": "Campo",
+      "kind": "input",
+      "refersTo": "input-field",
+      "description": "Campo branco com filete de 1px; foco em borda preta mais anel de 1px.",
+      "html": "<div class=\"ds-field\"><label for=\"ds-name\">Nome</label><input class=\"ds-input\" id=\"ds-name\" placeholder=\"(11) 99999-9999\"></div>",
+      "css": ".ds-field { display: flex; flex-direction: column; gap: 6px; font-family: 'Hanken Grotesk', system-ui, sans-serif; color: #000; } .ds-field label { font-size: 15px; font-weight: 600; } .ds-input { width: 100%; min-height: 52px; padding: 0 14px; border-radius: 2px; background: #fff; border: 1px solid #8f8f8c; outline: none; font: inherit; font-size: 17px; transition: border-color 150ms ease, box-shadow 150ms ease; } .ds-input::placeholder { color: #767673; } .ds-input:focus { border-color: #000; box-shadow: 0 0 0 1px #000; }"
+    },
+    {
+      "name": "Vitrine: letreiro, porta e peitoril",
+      "kind": "custom",
+      "refersTo": "door-panel",
+      "description": "Vidro escuro com reflexo, letreiro pintado, porta com filete e vaga livre, peitoril branco com a placa.",
+      "html": "<div class=\"ds-vitrine\"><div class=\"ds-glass\"><div class=\"ds-letreiro\"><span class=\"ds-sub\">Barbearia</span><span class=\"ds-nome\">Dom<br>Diego</span></div><div class=\"ds-porta\"><h2>Só com hora marcada</h2><div class=\"ds-linha\"><span>Terça a domingo</span><span>08h às 18h</span></div><div class=\"ds-linha\"><span>Cada atendimento</span><span>40 min</span></div><p class=\"ds-rot\">Próxima vaga livre</p><a href=\"#\" class=\"ds-vaga\">Hoje, 14:40</a></div></div><div class=\"ds-peitoril\"><a href=\"#\" class=\"ds-placa\">Marcar esse horário</a></div></div>",
+      "css": ".ds-vitrine { background: #0c0c0c; color: #fff; font-family: 'Hanken Grotesk', system-ui, sans-serif; } .ds-glass { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) minmax(220px, 300px); gap: 32px; align-items: end; padding: 32px 24px 40px; background: linear-gradient(112deg, transparent 0 22%, rgba(255,255,255,.075) 29%, transparent 36%), linear-gradient(180deg, rgba(0,0,0,.35), rgba(0,0,0,0) 28%, rgba(0,0,0,.2) 48%, rgba(0,0,0,.72) 100%); } .ds-letreiro { font-family: 'Bodoni Moda', 'Bodoni 72', Didot, serif; color: #fff; filter: drop-shadow(1px 0 0 #000) drop-shadow(-1px 0 0 #000) drop-shadow(0 1px 0 #000) drop-shadow(0 -1px 0 #000); } .ds-sub { display: block; font-style: italic; font-weight: 500; font-size: 26px; } .ds-nome { display: block; font-weight: 800; font-size: 88px; line-height: .84; letter-spacing: -0.025em; } .ds-porta { border-left: 1.5px solid rgba(255,255,255,.75); padding-left: 28px; } .ds-porta h2 { font-family: 'Bodoni Moda', 'Bodoni 72', Didot, serif; font-style: italic; font-weight: 500; font-size: 26px; line-height: 1.1; margin: 0 0 12px; } .ds-linha { display: flex; justify-content: space-between; gap: 16px; padding: 7px 0; font-size: 15px; } .ds-linha span:first-child, .ds-rot { color: rgba(255,255,255,.78); } .ds-rot { margin: 20px 0 6px; font-size: 14px; } .ds-vaga { font-family: 'Bodoni Moda', 'Bodoni 72', Didot, serif; font-weight: 800; font-size: 36px; line-height: 1.05; color: #fff; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.16em; } .ds-vaga:focus-visible { outline: 2px solid #fff; outline-offset: 3px; } .ds-peitoril { background: #fff; color: #000; border-top: 1.5px solid #000; padding: 20px 24px; } .ds-placa { display: inline-flex; align-items: center; min-height: 52px; padding: 0 28px; background: #000; color: #fff; border: 1.5px solid #000; border-radius: 2px; font-weight: 600; text-decoration: none; transition: background-color 150ms ease, color 150ms ease; } .ds-placa:hover { background: #fff; color: #000; }"
+    },
+    {
+      "name": "Abas do painel",
+      "kind": "nav",
+      "refersTo": "admin-tab",
+      "description": "Barra preta do painel e abas sublinhadas por traço de 3px.",
+      "html": "<div class=\"ds-topbar\"><span class=\"ds-brand\">Dom Diego <i>painel</i></span><button class=\"ds-sair\">Sair</button></div><nav class=\"ds-tabs\"><button class=\"ds-tab\" aria-selected=\"true\">Agenda do dia</button><button class=\"ds-tab\" aria-selected=\"false\">Agendamentos</button><button class=\"ds-tab\" aria-selected=\"false\">Serviços</button></nav>",
+      "css": ".ds-topbar { display: flex; align-items: center; justify-content: space-between; height: 60px; padding: 0 16px; background: #000; color: #fff; } .ds-brand { font-family: 'Bodoni Moda', 'Bodoni 72', Didot, serif; font-weight: 700; font-size: 22px; } .ds-brand i { font-weight: 400; font-size: 16px; } .ds-sair { min-height: 40px; padding: 0 14px; background: transparent; color: #fff; border: 1px solid #5a5a58; border-radius: 2px; font-weight: 600; font-size: 14px; cursor: pointer; transition: background-color 150ms ease, color 150ms ease; } .ds-sair:hover { background: #fff; color: #000; border-color: #fff; } .ds-tabs { display: flex; gap: 4px; padding: 0 16px; background: #fff; border-bottom: 1px solid #000; font-family: 'Hanken Grotesk', system-ui, sans-serif; } .ds-tab { background: none; border: none; border-bottom: 3px solid transparent; margin-bottom: -1px; padding: 14px 12px 12px; color: #4d4d4b; font-weight: 500; font-size: 15px; cursor: pointer; transition: color 150ms ease, border-color 150ms ease; } .ds-tab:hover { color: #000; } .ds-tab[aria-selected=\"true\"] { color: #000; font-weight: 600; border-bottom-color: #000; } .ds-tab:focus-visible { outline: 2px solid #000; outline-offset: 3px; }"
+    },
+    {
+      "name": "Linhas da agenda do dia",
+      "kind": "custom",
+      "refersTo": "admin-slot-row",
+      "description": "Régua de horários: livre em branco, ocupado como faixa de esmalte preto, fechado em cinza.",
+      "html": "<div class=\"ds-slots-list\"><div class=\"ds-row\"><div class=\"ds-time\">08:00<small>até 08:40</small></div><div class=\"ds-free\">Livre</div><div class=\"ds-actions\"><button class=\"ds-sm\">Agendar</button></div></div><div class=\"ds-row ds-booked\"><div class=\"ds-time\">08:40<small>até 09:20</small></div><div><div class=\"ds-who\">João Silva</div><div class=\"ds-sub\">(11) 99999-9999</div></div><div class=\"ds-actions\"><button class=\"ds-sm\">Alterar</button><button class=\"ds-sm ds-danger\">Cancelar</button></div></div><div class=\"ds-row ds-closed\"><div class=\"ds-time\">09:20<small>até 10:00</small></div><div class=\"ds-free\">Fechado: médico</div><div></div></div></div>",
+      "css": ".ds-slots-list { display: flex; flex-direction: column; border-top: 1px solid #000; font-family: 'Hanken Grotesk', system-ui, sans-serif; font-size: 16px; } .ds-row { display: grid; grid-template-columns: 88px minmax(0, 1fr) auto; gap: 12px; align-items: center; background: #fff; color: #000; border-bottom: 1px solid #dcdcd9; padding: 12px 14px; } .ds-time { font-weight: 600; } .ds-time small { display: block; color: #6b6b68; font-weight: 400; font-size: 12px; } .ds-free { color: #6b6b68; } .ds-who { font-weight: 600; } .ds-sub { color: #4d4d4b; font-size: 14px; margin-top: 2px; } .ds-actions { display: flex; gap: 6px; justify-content: flex-end; } .ds-sm { min-height: 40px; padding: 0 14px; background: transparent; color: #000; border: 1px solid #c9c9c6; border-radius: 2px; font-weight: 600; font-size: 14px; cursor: pointer; transition: background-color 150ms ease, color 150ms ease; } .ds-sm:hover { background: #000; color: #fff; border-color: #000; } .ds-booked { background: #000; color: #fff; border-bottom-color: #2a2a28; } .ds-booked .ds-time small, .ds-booked .ds-sub { color: #c8c8c5; } .ds-booked .ds-sm { color: #fff; border-color: #5a5a58; } .ds-booked .ds-sm:hover { background: #fff; color: #000; border-color: #fff; } .ds-booked .ds-danger { color: #ffb4ad; border-color: #7a3a35; } .ds-booked .ds-danger:hover { background: #ffb4ad; color: #000; border-color: #ffb4ad; } .ds-closed { background: #efefed; } .ds-sm:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "A Vitrine Pintada",
+    "overview": "O site é a vitrine da barbearia vista da calçada. A primeira tela é um vidro escuro (a foto real atrás, em preto e branco, apagada até o tom do salão) com o letreiro pintado à mão em Bodoni Moda: \"Barbearia\" pequeno em itálico sobre \"Dom Diego\" enorme, letras brancas com um filete preto por fora. À direita do letreiro fica a porta: um filete vertical branco, \"Só com hora marcada\", os horários da casa e a próxima vaga livre escrita grande e clicável. Embaixo do vidro, o peitoril branco segura a placa preta \"Marcar esse horário\".\n\nDa vitrine para dentro, o mundo é papel de parede branco e esmalte preto. Nada fica dentro de caixas ou cartões: serviços, opções de agendamento e linhas da agenda são listas sobre linhas de base, separadas por filetes, como as réguas e tabelas de preço pintadas em barbearias antigas. A cor é quase toda preto e branco; o cinza só aparece como tinta mais fraca, filete fino ou superfície desabilitada. Vermelho e verde existem apenas para avisos de erro e sucesso.\n\nO painel do barbeiro (/admin) é o mesmo mundo em modo de trabalho: fundo de parede suave, barra preta no topo, abas sublinhadas, e a agenda do dia como uma régua de linhas em que o horário ocupado vira uma faixa de esmalte preto. É denso, rápido de ler entre um cliente e outro, e sem enfeite.",
+    "keyCharacteristics": [
+      "Preto puro (#000) e branco puro (#fff) como as duas tintas principais; cinzas só como tinta secundária e filete.",
+      "Letreiro em Bodoni Moda de contraste alto, texto corrido em Hanken Grotesk com números tabulares.",
+      "Listas com filetes em vez de cartões: filete preto de 1,5px abre cada lista, filete cinza de 1px separa as linhas.",
+      "Placas retangulares pretas com cantos de 2px como botões; o escolhido vira esmalte preto.",
+      "Plano por padrão: sem sombras na página pública; profundidade só no vidro (foto, máscara e reflexo diagonal).",
+      "Um único gesto de movimento com caráter: o letreiro é pintado uma vez, da esquerda para a direita."
+    ],
+    "rules": [
+      {
+        "name": "The Two Paints Rule",
+        "body": "O mundo é pintado com duas tintas, preto #000 e branco #fff. Cinza nunca é cor de marca: é tinta mais fraca, filete ou estado desabilitado. Não existe cor de destaque; o destaque é inverter (preto vira branco, branco vira preto).",
+        "section": "colors"
+      },
+      {
+        "name": "The Warning-Only Color Rule",
+        "body": "Vermelho e verde aparecem só para erro, cancelamento e confirmação. Nunca como decoração, nunca em títulos.",
+        "section": "colors"
+      },
+      {
+        "name": "The Signpainter Rule",
+        "body": "Bodoni Moda é para o que estaria pintado no vidro ou na tabela: nomes, títulos, preços, números de passo, datas e a vaga livre. Tudo que se lê como instrução, rótulo ou texto corrido é Hanken Grotesk.",
+        "section": "typography"
+      },
+      {
+        "name": "The Outline-Outside Rule",
+        "body": "Letra branca sobre o vidro leva o filete preto por fora (quatro sombras de 1px sem desfoque), nunca um `text-stroke` preto, que come as hastes finas da Bodoni. O `text-stroke` branco existe só como o risco de rascunho durante a pintura e some no fim.",
+        "section": "typography"
+      },
+      {
+        "name": "The Ruled Page Rule",
+        "body": "O ritmo vertical vem dos filetes, não de caixas: 1,5px preto abre uma lista ou seção, 1px cinza (#dcdcd9) separa itens. Um bloco novo começa numa linha, não numa borda fechada.",
+        "section": "layout"
+      },
+      {
+        "name": "The Glass-Only Depth Rule",
+        "body": "Profundidade na página pública só existe dentro do vidro da vitrine. Fora dele, superfícies são planas e separadas por filetes.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do pintar com duas tintas: preto #000 para texto, placas e escolha; branco #fff para fundo e letra sobre o vidro.",
+      "Do separar conteúdo com filetes: 1,5px preto para abrir uma lista ou seção, 1px #dcdcd9 entre itens.",
+      "Do usar placas retangulares de cantos 2px e 52px de altura como botões; o hover inverte as tintas.",
+      "Do marcar a opção escolhida como esmalte preto com texto branco (serviço, dia, horário, segmento, horário ocupado no painel).",
+      "Do usar Bodoni Moda só para o que seria pintado (nome, títulos, preços, números, datas, vaga livre) e Hanken Grotesk para todo o resto, com números tabulares.",
+      "Do mostrar fotos reais do dono em preto e branco, sem esticar além do tamanho original.",
+      "Do manter o gesto de pintar o letreiro (1200ms, cubic-bezier(0.77, 0, 0.175, 1)) como o único movimento de chegada, e mostrar o letreiro pronto com movimento reduzido.",
+      "Do manter o retorno de toque curto: escala 0,97 em 160ms com cubic-bezier(0.23, 1, 0.32, 1), cores em 120-150ms."
+    ],
+    "donts": [
+      "Don't colocar serviços, horários ou agendamentos em cartões ou caixas com sombra; são linhas de uma tabela pintada.",
+      "Don't introduzir uma cor de destaque. Vermelho e verde são só para erro, cancelamento e confirmação.",
+      "Don't usar sombra na página pública; profundidade só dentro do vidro.",
+      "Don't contornar a letra do letreiro com `text-stroke` preto; o filete preto vai por fora.",
+      "Don't arredondar placas, opções e campos além de 2px.",
+      "Don't usar fotos de banco de imagem nem esticar as fotos do dono (cerca de 550px de largura) para fundo de tela cheia."
+    ]
+  }
+}

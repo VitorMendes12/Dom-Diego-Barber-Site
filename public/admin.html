@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Painel | Barbearia Dom Diego</title>
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='black'/><text x='50' y='72' font-size='66' text-anchor='middle' fill='white' font-family='Didot,Bodoni 72,serif' font-weight='bold' font-style='italic'>D</text></svg>">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/admin.css">
+</head>
+<body class="admin">
+
+  <!-- Login -->
+  <div class="login-wrap" id="login-view" hidden>
+    <form class="login-card" id="login-form">
+      <div class="brand"><span class="brand-name">Dom Diego</span></div>
+      <p>Painel do barbeiro</p>
+      <div class="field">
+        <label for="login-pass">Senha</label>
+        <input class="input" type="password" id="login-pass" autocomplete="current-password" required autofocus>
+      </div>
+      <div id="login-error" class="alert alert-error" hidden></div>
+      <button class="btn btn-block" type="submit">Entrar</button>
+    </form>
+  </div>
+
+  <!-- App -->
+  <div id="app-view" hidden>
+    <header class="topbar">
+      <div class="container">
+        <a href="/" class="brand" target="_blank" title="Abrir o site"><span class="brand-name">Dom Diego</span><span class="brand-sub">painel</span></a>
+        <button class="btn btn-ghost btn-sm" id="logout-btn">Sair</button>
+      </div>
+    </header>
+    <nav class="tabs">
+      <div class="container" role="tablist">
+        <button class="tab" role="tab" data-tab="agenda" aria-selected="true">Agenda do dia</button>
+        <button class="tab" role="tab" data-tab="lista">Agendamentos</button>
+        <button class="tab" role="tab" data-tab="fechar">Fechar agenda</button>
+        <button class="tab" role="tab" data-tab="servicos">Serviços</button>
+        <button class="tab" role="tab" data-tab="calendario">Minha agenda no celular</button>
+      </div>
+    </nav>
+
+    <main class="admin-main container">
+      <!-- Agenda do dia -->
+      <section data-panel="agenda">
+        <p class="resumo-dia" aria-live="polite">Hoje: <strong id="st-today">-</strong>. Amanhã: <strong id="st-tomorrow">-</strong>. Próximos 7 dias: <strong id="st-week">-</strong>.</p>
+        <div class="panel-title">
+          <h2>Agenda</h2>
+          <div class="day-nav">
+            <button class="btn btn-ghost btn-sm" id="day-prev" aria-label="Dia anterior">‹</button>
+            <input class="input" type="date" id="day-input">
+            <button class="btn btn-ghost btn-sm" id="day-next" aria-label="Próximo dia">›</button>
+            <button class="btn btn-ghost btn-sm" id="day-today">Hoje</button>
+          </div>
+        </div>
+        <p class="day-label" id="day-label"></p>
+        <div id="day-banner"></div>
+        <div class="slots-list" id="day-slots"></div>
+      </section>
+
+      <!-- Lista -->
+      <section data-panel="lista" hidden>
+        <div class="panel-title">
+          <h2>Agendamentos</h2>
+          <button class="btn btn-sm" id="new-booking-btn">+ Novo agendamento</button>
+        </div>
+        <div class="filters">
+          <input class="input search" id="f-q" placeholder="Buscar por nome, telefone, e-mail ou serviço">
+          <input class="input" type="date" id="f-from" aria-label="De">
+          <input class="input" type="date" id="f-to" aria-label="Até">
+          <select class="input" id="f-status" aria-label="Situação">
+            <option value="confirmed">Confirmados</option>
+            <option value="cancelled">Cancelados</option>
+            <option value="all">Todos</option>
+          </select>
+        </div>
+        <div class="card-list" id="booking-list"></div>
+      </section>
+
+      <!-- Fechar agenda -->
+      <section data-panel="fechar" hidden>
+        <div class="panel-title"><h2>Fechar agenda</h2></div>
+        <div class="grid-2">
+          <form class="box" id="closure-form">
+            <h3>Bloquear horários</h3>
+            <div class="seg" role="group">
+              <button type="button" data-mode="days" aria-pressed="true">Dia(s) inteiro(s)</button>
+              <button type="button" data-mode="hours" aria-pressed="false">Só alguns horários</button>
+            </div>
+            <div class="row-2">
+              <div class="field"><label for="c-start">De</label><input class="input" type="date" id="c-start" required></div>
+              <div class="field"><label for="c-end">Até</label><input class="input" type="date" id="c-end"></div>
+            </div>
+            <div class="row-2" id="c-hours" hidden>
+              <div class="field"><label for="c-st">Das</label><select class="input" id="c-st"></select></div>
+              <div class="field"><label for="c-et">Até</label><select class="input" id="c-et"></select></div>
+            </div>
+            <div class="field">
+              <label for="c-reason">Motivo (só você vê)</label>
+              <input class="input" id="c-reason" maxlength="200" placeholder="Ex.: médico, viagem, feriado">
+            </div>
+            <button class="btn btn-block" type="submit">Fechar agenda</button>
+            <p class="hint">Os clientes não conseguirão escolher esses horários. Agendamentos já feitos não são cancelados automaticamente: você verá a lista para decidir.</p>
+          </form>
+          <div>
+            <div id="closure-affected"></div>
+            <div class="box">
+              <h3>Períodos fechados</h3>
+              <div id="closure-list"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Serviços -->
+      <section data-panel="servicos" hidden>
+        <div class="panel-title">
+          <h2>Serviços</h2>
+          <button class="btn btn-sm" id="new-service-btn">+ Novo serviço</button>
+        </div>
+        <div class="box"><div id="service-list"></div></div>
+        <p class="hint">Serviços desativados não aparecem para o cliente. Deixe o preço em branco para não exibir.</p>
+      </section>
+
+      <!-- Calendário -->
+      <section data-panel="calendario" hidden>
+        <div class="panel-title"><h2>Minha agenda no celular</h2></div>
+        <div class="grid-2">
+          <div class="box">
+            <h3>Opção 1: assinar a agenda (recomendado no iPhone)</h3>
+            <p class="hint" style="margin-top:0">Todos os agendamentos aparecem automaticamente na sua agenda, incluindo alterações e cancelamentos.</p>
+            <div class="copy-row">
+              <input class="input" id="cal-url" readonly>
+              <button class="btn btn-sm" id="cal-copy" type="button">Copiar</button>
+            </div>
+            <a class="btn btn-ghost btn-sm" id="cal-webcal">Abrir no celular (iPhone)</a>
+            <ol class="steps-list">
+              <li><strong>iPhone:</strong> abra esta página no celular e toque em “Abrir no celular”, ou vá em Ajustes › Calendário › Contas › Adicionar conta › Outra › Adicionar calendário assinado e cole o link. Em “Buscar”, escolha a cada 15 minutos.</li>
+              <li><strong>Google Agenda:</strong> no computador, acesse calendar.google.com › “Outras agendas” › “+” › “Do URL” e cole o link. O Google atualiza algumas vezes por dia, por isso no Android prefira a opção 2.</li>
+            </ol>
+            <p class="hint">Esse link funciona como uma senha. Se ele vazar, gere um novo:</p>
+            <button class="btn btn-danger btn-sm" id="cal-regen" type="button">Gerar novo link</button>
+          </div>
+          <div class="box">
+            <h3>Opção 2: convite por e-mail (recomendado no Android)</h3>
+            <p class="hint" style="margin-top:0" id="email-status"></p>
+            <p class="hint">A cada novo agendamento, alteração ou cancelamento, você recebe um e-mail com convite. No Gmail, o Google Agenda adiciona o horário na hora. Configure <code>OWNER_EMAIL</code> e o SMTP no arquivo <code>.env</code>.</p>
+            <p class="hint">Use só uma das opções para não ver os horários em dobro.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <div id="modal-root"></div>
+  <script src="/js/admin.js"></script>
+</body>
+</html>
