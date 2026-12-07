@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Barbearia Dom Diego | Só com hora marcada</title>
+  <meta name="description" content="Barbearia Dom Diego: corte, barba e acabamento, só com hora marcada. Veja a próxima vaga livre e marque pelo celular.">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='black'/><text x='50' y='72' font-size='66' text-anchor='middle' fill='white' font-family='Didot,Bodoni 72,serif' font-weight='bold' font-style='italic'>D</text></svg>">
+  <link rel="preload" href="/fonts/bodoni-moda-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header class="vitrine">
+    <div class="glass">
+      <div class="glass-photo" id="glass-photo" aria-hidden="true"></div>
+      <div class="container vitrine-nav">
+        <a href="/" class="brand"><span class="brand-name">Dom Diego</span></a>
+        <nav aria-label="Principal">
+          <a href="#servicos">Serviços</a>
+          <a href="#endereco">Endereço</a>
+          <a href="#agendar">Agendar</a>
+        </nav>
+      </div>
+      <div class="container glass-body">
+        <h1 class="letreiro">
+          <span class="sub pinta">Barbearia</span>
+          <span class="nome pinta">Dom<br>Diego</span>
+        </h1>
+        <div class="porta">
+          <h2>Só com hora marcada</h2>
+          <dl>
+            <div class="linha"><dt>Aberta desde</dt><dd>2019</dd></div>
+            <div class="linha"><dt>Terça a domingo</dt><dd>08h às 18h</dd></div>
+            <div class="linha"><dt>Segunda</dt><dd>Fechado</dd></div>
+            <div class="linha"><dt>Cada atendimento</dt><dd>40 min</dd></div>
+          </dl>
+          <div class="vaga" id="vaga" aria-live="polite">
+            <p>Próxima vaga livre</p>
+            <a href="#agendar" id="next-slot">consultando a agenda…</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="peitoril">
+      <div class="container">
+        <a href="#agendar" class="btn" id="cta-next">Marcar esse horário</a>
+        <p>ou <a href="#agendar">escolha outro dia e serviço</a> logo abaixo.</p>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="secao" id="servicos">
+      <div class="container duas">
+        <div>
+          <h2>Serviços</h2>
+          <p class="intro">Cada atendimento leva em média 40 minutos. Você chega no horário marcado e já senta na cadeira.</p>
+        </div>
+        <ul class="precos" id="services-list"></ul>
+      </div>
+    </section>
+
+    <section class="secao" id="fotos" hidden>
+      <div class="container">
+        <h2>Pela vitrine</h2>
+        <p class="intro">Cortes feitos aqui, na cadeira da Dom Diego.</p>
+        <div class="galeria" id="galeria"></div>
+      </div>
+    </section>
+
+    <section class="secao agenda" id="agendar">
+      <div class="container">
+        <h2>Marque seu horário</h2>
+        <p class="intro">Escolha o serviço, o dia e o horário. Só aparecem horários livres, com pelo menos 2 horas de antecedência.</p>
+
+        <div id="booking-flow">
+          <div class="passo">
+            <span class="num" aria-hidden="true">1</span>
+            <div>
+              <h3>Serviço</h3>
+              <div class="choice-grid" id="service-options" role="group" aria-label="Serviço"></div>
+            </div>
+          </div>
+
+          <div class="passo">
+            <span class="num" aria-hidden="true">2</span>
+            <div>
+              <h3>Dia</h3>
+              <div class="day-strip" id="day-strip" role="group" aria-label="Dia"></div>
+            </div>
+          </div>
+
+          <div class="passo">
+            <span class="num" aria-hidden="true">3</span>
+            <div>
+              <h3>Horário</h3>
+              <div class="slot-grid" id="slot-grid" role="group" aria-label="Horário"></div>
+              <p class="hint" id="slot-hint">Escolha um dia para ver os horários.</p>
+            </div>
+          </div>
+
+          <form class="passo" id="step-form" novalidate>
+            <span class="num" aria-hidden="true">4</span>
+            <div>
+              <h3>Seus dados</h3>
+              <div class="field">
+                <label for="f-name">Nome</label>
+                <input class="input" id="f-name" name="name" autocomplete="name" required maxlength="80">
+              </div>
+              <div class="row-2">
+                <div class="field">
+                  <label for="f-phone">Telefone ou WhatsApp</label>
+                  <input class="input" id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="(11) 99999-9999" required>
+                </div>
+                <div class="field">
+                  <label for="f-email">E-mail</label>
+                  <input class="input" id="f-email" name="email" type="email" autocomplete="email" placeholder="voce@email.com" required maxlength="120">
+                </div>
+              </div>
+              <p class="resumo" id="resumo" aria-live="polite"></p>
+              <div id="form-error" class="alert alert-error" role="alert" hidden></div>
+              <button type="submit" class="btn" id="submit-btn">Confirmar horário</button>
+            </div>
+          </form>
+        </div>
+
+        <div id="booking-success" class="confirmado" hidden tabindex="-1">
+          <h2>Está marcado.</h2>
+          <p class="quando" id="success-when"></p>
+          <p id="success-msg"></p>
+          <div class="acoes">
+            <a class="btn" id="btn-google" target="_blank" rel="noopener">Salvar no Google Agenda</a>
+            <a class="btn btn-ghost" id="btn-ics">Salvar na agenda do iPhone</a>
+          </div>
+          <small>No Android, use o Google Agenda. O segundo botão também funciona no Outlook.</small>
+          <p style="margin-top:28px"><button class="btn btn-ghost btn-sm" id="btn-again">Marcar outro horário</button></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="porta-final" id="endereco">
+    <div class="container">
+      <h2 id="footer-name">Barbearia Dom Diego</h2>
+      <div class="cols">
+        <div>
+          <h3>Horário</h3>
+          <p>Terça a domingo, das 08h às 18h.<br>Fechado às segundas.</p>
+        </div>
+        <div id="card-address" hidden>
+          <h3>Endereço</h3>
+          <p id="shop-address"></p>
+        </div>
+        <div id="card-phone" hidden>
+          <h3>Contato</h3>
+          <p id="shop-phone"></p>
+        </div>
+      </div>
+      <div class="rodape">
+        <span>© <span id="year"></span> Barbearia Dom Diego</span>
+        <a href="/admin">Área do barbeiro</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/booking.js"></script>
+</body>
+</html>
